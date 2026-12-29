@@ -1,0 +1,14 @@
+{
+  "ntfyTopic": "CHANGE-ME-to-a-long-random-name",
+  "maxPrice": 45000,
+  "includeOnTheWay": true,
+  "onlyTrims": [],
+  "skipTrims": [
+    "Model Y L"
+  ],
+  "zip": "90012",
+  "lat": 34.0537,
+  "lng": -118.2428,
+  "region": "CA",
+  "checkEveryMinutes": 5
+}

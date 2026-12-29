@@ -1,0 +1,6 @@
+node_modules/
+chrome-profile/
+config.json
+seen.json
+watch.log
+history.jsonl
