@@ -7,6 +7,21 @@ cars at nearby stores. Some are "Available Today", and some arrive in about 1 to
 can be gone in minutes. This script checks that list about every 5 minutes and alerts your phone
 when a car matches your settings.
 
+## Easiest way: give it to your AI agent
+
+Paste this to an AI agent that can run things on your computer, such as Claude Code or Codex. Change
+the price, the area and the rest to what you want:
+
+> Set up https://github.com/hugotomita1201/tesla-model-y-alert on this computer and follow its
+> AGENTS.md. I want a Model Y under $45,000 near Los Angeles, available today or within 3 weeks. Not
+> the Model Y L.
+
+The agent does the setup. You install the free [ntfy](https://ntfy.sh/) app on your phone and tell the
+agent when the test alert arrives. Later, just tell it what to change: "make it 50k", "only Performance",
+"turn it off".
+
+To do it yourself instead, follow the steps below.
+
 ## What you need
 
 - A computer that stays on, awake and online
@@ -16,7 +31,7 @@ when a car matches your settings.
 
 It was built and tested on Windows. Mac and Linux should work but are not tested.
 
-## Set it up
+## Set it up yourself
 
 1. Download this project (green **Code** button, then **Download ZIP**) and unzip it.
 2. Open a terminal in that folder and run:
